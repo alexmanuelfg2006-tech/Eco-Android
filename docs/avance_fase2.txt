@@ -1,0 +1,15 @@
+[Eco-Android] Cargando módulos del kernel...
+[Eco-Android] Verificando nodos Binder IPC...
+crw------- 1 root root 10, 264 dic  3 23:16 /dev/binder
+
+/dev/binderfs:
+total 0
+[Eco-Android] Iniciando entorno aislado (MemoryMax=256M)...
+=== Eco-Android RootFS Activo ===
+Linux debian 6.12.118+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.118-1 (2026-11-20) x86_64 GNU/Linux
+              total        used        free      shared  buff/cache   available
+Mem:           2960         134        2738           1          88        2704
+Swap:          1060           0        1060
+PID   USER     COMMAND
+    1 0        /bin/sh -c      mount -t proc proc /proc 2>/dev/null || true     mount -t sysfs sys /sys 2>/dev/null || true     echo '=== Eco-Android RootFS Activo ==='     uname -a     free -m     ps   
+    6 0        {ps} /bin/sh -c      mount -t proc proc /proc 2>/dev/null || true     mount -t sysfs sys /sys 2>/dev/null || true     echo '=== Eco-Android RootFS Activo ==='     uname -a     free -m     ps   
