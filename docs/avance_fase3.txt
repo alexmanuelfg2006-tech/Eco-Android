@@ -1,0 +1,14 @@
+[Eco-Android] Cargando modulos del kernel...
+[Eco-Android] Preparando nodos de dispositivo en rootfs...
+[Eco-Android] Iniciando entorno Android minimo (MemoryMax=256M)...
+=== Eco-Android UserSpace Activo ===
+ANDROID_ROOT=/system
+ANDROID_DATA=/data
+crw-------    1 0        0          10, 264 Dec  4 03:16 /dev/binder
+ro.product.model=Eco-Android-x86_64
+ro.product.brand=UNEFA-Lab
+ro.product.device=eco_android_vm
+ro.build.version.release=14-lite
+ro.build.type=userdebug
+dalvik.vm.heapsize=128m
+toybox 0.8.9

@@ -1,0 +1,6 @@
+ro.product.model=Eco-Android-x86_64
+ro.product.brand=UNEFA-Lab
+ro.product.device=eco_android_vm
+ro.build.version.release=14-lite
+ro.build.type=userdebug
+dalvik.vm.heapsize=128m
